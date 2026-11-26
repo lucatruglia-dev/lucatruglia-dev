@@ -19,7 +19,7 @@
 
 **Backend, CMS & Databases**
 
-[![Skills](https://skillicons.dev/icons?i=py,flask,django,nodejs,php,mysql,sanity)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=py,flask,django,nodejs,php,mysql,java)](https://skillicons.dev)
 
 **Tools & Workflow**
 
